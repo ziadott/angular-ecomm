@@ -13,16 +13,16 @@ import { ProductCard } from "./product-card/product-card";
     </div> 
     `,
 })
-export class ProductsList implements OnInit{
+export class ProductsList {
 
-  async ngOnInit() {
+  /* async ngOnInit() {
     const res = await fetch('https://fakestoreapi.com/products');
     const data = await res.json()
     this.products.set(data)
-  }
+  } */
 
   products = signal<Product[]>([
-    /* {
+    {
       id: 1,
       title: 'Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops',
       price: 109.95,
@@ -51,6 +51,6 @@ export class ProductsList implements OnInit{
       price: 15.99,
       image: 'https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png',
       stock: 7,
-    }, */
+    },
   ]);
 }
